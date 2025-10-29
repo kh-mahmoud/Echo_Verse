@@ -84,7 +84,7 @@ Because every story **deserves to be heard — and remembered.**
 <br/>
 
 <p align="center">
-  <a href="https://echo-verse.vercel.app" target="_blank">
+  <a href="https://echo-verse-mocha.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🚀_Launch_Echo_Verse-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Echo Verse" width="250"/>
   </a>
 </p>
