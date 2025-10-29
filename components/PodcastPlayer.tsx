@@ -142,7 +142,6 @@ const PodcastPlayer = () => {
                 height={64}
                 alt="player1"
                 className="aspect-square rounded-xl"
-                unoptimized
               />
             </Link>
             <div className="flex w-[160px] flex-col">
