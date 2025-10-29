@@ -29,7 +29,6 @@ const PodcastCard = ({podcast}: {podcast:PodcastCardProps}) => {
           height={174}
           alt={podcast.title}
           className="aspect-square h-fit w-full rounded-xl 2xl:size-[200px]"
-          unoptimized
         />
         <div className="flex flex-col">
           <h1 className="text-16 truncate font-bold text-white-1">{podcast.title}</h1>
