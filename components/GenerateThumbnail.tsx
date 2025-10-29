@@ -170,7 +170,6 @@ const GenerateThumbnail = ({
             width={400}
             height={400}
             alt="thumbnail"
-            unoptimized
           />
         </div>
       )}
